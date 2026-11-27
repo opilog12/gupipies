@@ -1,5 +1,17 @@
 [
     {
+    "id": "wiadomosc4",
+    "date": "2026-11-27",
+    "title": {
+      "pl": "Nowi Gracze",
+      "en": "New Players"
+    },
+    "description": {
+      "pl": "Rozpoczęliśmy proces dodawania nowych graczy na nasz serwer Minecraft! W związku z tym, przez pewien czas nowi członkowie będą posiadać rolę Trial na Discordzie, a w grze będą oznaczeni prefixem Test. Jeśli zauważycie jakiekolwiek łamanie zasad przez graczy, prosimy o zgłoszenie tego bezpośrednio do mnie w wiadomości prywatnej. Każde zgłoszenie zostanie sprawdzone. Dziękujemy za pomoc w dbaniu o porządek i dobrą atmosferę na serwerze! 🤝",
+      "en": "We have begun the process of adding new players to our Minecraft server! As a result, new members will temporarily have the Trial role on Discord and will be marked with the Test prefix in-game. If you notice any players breaking the rules, please report it directly to me via DM. Every report will be reviewed. Thank you for helping us maintain a clean and friendly atmosphere on the server! 🤝"
+    }
+  },
+    {
     "id": "wiadomosc3",
     "date": "2026-11-16",
     "title": {
