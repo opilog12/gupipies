@@ -342,27 +342,6 @@ function videoMarkup(item) {
   const noSubtitlesUrl =
     item.videoNoSubtitles?.trim() || "";
 
-  const singleVideoUrl =
-    item.video?.trim() || "";
-
-  // Jeden film bez przełączania wersji
-  if (singleVideoUrl) {
-    return `
-      <div class="video-block">
-        <div class="video-frame">
-          <iframe
-            src="${escapeHTML(singleVideoUrl)}"
-            title="${escapeHTML(text(item.title))}"
-            loading="lazy"
-            allow="autoplay; encrypted-media"
-            allowfullscreen>
-          </iframe>
-        </div>
-      </div>
-    `;
-  }
-
-  // Dwie wersje filmu
   if (!subtitlesUrl && !noSubtitlesUrl) {
     return "";
   }
@@ -376,7 +355,9 @@ function videoMarkup(item) {
         class="video-option active"
         data-video-url="${escapeHTML(noSubtitlesUrl)}"
       >
-        ${escapeHTML(translate("noSubtitles"))}
+        ${escapeHTML(
+          translate("noSubtitles")
+        )}
       </button>
     `;
   }
@@ -390,7 +371,9 @@ function videoMarkup(item) {
         }"
         data-video-url="${escapeHTML(subtitlesUrl)}"
       >
-        ${escapeHTML(translate("subtitles"))}
+        ${escapeHTML(
+          translate("subtitles")
+        )}
       </button>
     `;
   }
@@ -400,11 +383,13 @@ function videoMarkup(item) {
 
   return `
     <div class="video-block">
+
       <div class="video-switch">
         ${buttons}
       </div>
 
       <div class="video-frame">
+
         <iframe
           src="${escapeHTML(initialUrl)}"
           title="${escapeHTML(text(item.title))}"
@@ -412,7 +397,9 @@ function videoMarkup(item) {
           allow="autoplay; encrypted-media"
           allowfullscreen>
         </iframe>
+
       </div>
+
     </div>
   `;
 }
