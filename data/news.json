@@ -1,4 +1,29 @@
 [
+      {
+    "id": "wiadomosc6",
+    "date": "2026-12-06",
+    "title": {
+      "pl": "Świąteczny styl",
+      "en": "Christmas design"
+    },
+    "description": {
+      "pl": "Świąteczny klimat zawitał również na naszą stronę internetową! 🎄✨ Z okazji nadchodzących świąt przygotowaliśmy dla Was wyjątkową, świąteczną odsłonę naszej strony. Przez cały okres świąteczny będzie ona utrzymana w specjalnie dopasowanej oprawie, pełnej bożonarodzeniowego klimatu! Mamy nadzieję, że nowy wygląd przypadnie Wam do gustu i pozwoli jeszcze bardziej poczuć magię świąt! 🎅",
+      "en": "The Christmas spirit has arrived on our website too! 🎄✨ To celebrate the upcoming holidays, we've prepared a special festive makeover for our website. Throughout the holiday season, it will feature a unique Christmas-themed design, filled with the magic and atmosphere of the festive season! We hope you enjoy the new look and that it helps you get into the Christmas spirit! 🎅"
+    }
+  },
+      {
+    "id": "wiadomosc5",
+    "date": "2026-12-06",
+    "title": {
+      "pl": "Igrzyska",
+      "en": "Hunger Games"
+    },
+    "description": {
+      "pl": "Za nami kolejne emocjonujące Igrzyska na naszym serwerze Minecraft! Po zaciętej rywalizacji i wielu niezapomnianych momentach poznaliśmy zwycięzcę! Tytuł zwycięzcy Igrzysk zdobył drip_milosz! 🏆 Gratulujemy zwycięzcy świetnego wyniku, a wszystkim uczestnikom dziękujemy za udział i wspólną zabawę! Do zobaczenia podczas kolejnych Wydarzeń! ⚔️",
+      "en": "Another exciting Hunger Games event on our Minecraft server has come to an end! After an intense competition filled with unforgettable moments, we've finally got our winner! The title of Hunger Games Champion goes to drip_milosz! 🏆 Congratulations to the winner on this amazing achievement, and thank you to all participants for taking part and making this event enjoyable! See you at our next events! ⚔️"
+    },
+    "video": "https://drive.google.com/file/d/1HF17oq_lcqSsqspHmBC6zw3lP9x439Z-/preview"
+  },
     {
     "id": "wiadomosc4",
     "date": "2026-11-27",
